@@ -1,0 +1,15 @@
+<div style="padding: 20px; border: 2px solid #4CAF50; border-radius: 10px; font-family: sans-serif; background-color: #f9f9f9;">
+  <h3>AI Time Saver Calculator</h3>
+  <p>How many hours do you save per day using AI?</p>
+  <input type="number" id="hours" placeholder="Enter hours">
+  <button onclick="calculate()" style="cursor:pointer;">Calculate Annual Savings</button>
+  <p id="result" style="font-weight: bold; color: #2e7d32;"></p>
+</div>
+
+<script>
+function calculate() {
+  var h = document.getElementById('hours').value;
+  var days = h * 365;
+  document.getElementById('result').innerHTML = "You save approximately <strong>" + days + "</strong> hours per year!";
+}
+</script>
